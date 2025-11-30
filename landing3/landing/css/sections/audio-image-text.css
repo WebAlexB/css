@@ -1,0 +1,252 @@
+section.img-txt {
+    padding: 0 20px;
+    margin: 50px auto;
+    font-family: "Ubuntu", serif;
+}
+.img-txt__title {
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+    line-height: 1;
+    letter-spacing: 0;
+    color: #6F3091;
+    margin-bottom: 50px;
+}
+.audio.remade .img-txt__title-inner {
+    position: relative;
+    max-width: 220px;
+    text-align: left;
+}
+.audio.remade .img-txt__title {
+    display: flex;
+    justify-content: right;
+}
+.audio.remade .img-txt__title img {
+    position: absolute;
+    width: 61px;
+    height: 61px;
+    top: -15px;
+    left: -50px;
+}
+.audio.remade .img-txt__img--img img {
+    aspect-ratio: 3 / 4;
+    object-position: bottom;
+}
+.audio.remade.img-landscape .img-txt__img--img img {
+    aspect-ratio: 3 / 2;
+    object-position: center -180px;
+}
+.img-txt__wrapper {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 30px;
+}
+.img-txt__img--img {
+    background: linear-gradient(180deg, #F6E5FA 0%, #E8F0FF 100%);
+    border-radius: 24px;
+    padding: 5px;
+    display: flex;
+    margin-bottom: 13px;
+}
+.img-txt__img--img img {
+    border-radius: 20px;
+}
+.img-txt__img--img-description {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: Italic;
+    font-size: 13px;
+    line-height: 1;
+    letter-spacing: 0;
+    text-align: center;
+    color: #BDCAE3;
+    width: 90%;
+    margin: 0 auto;
+}
+.img-txt__content {
+    font-family: "Ubuntu", sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    letter-spacing: 0;
+    color: #6F3091;
+    padding: 25px 0 0 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.img-txt__content:before {
+    content: '';
+    width: 4px;
+    height: 60px;
+    background: #EEDBF4;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.img-txt__content--title {
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1;
+    letter-spacing: 0;
+    margin: 0;
+    padding-left: 40px;
+}
+.img-txt__content--list {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 330px;
+}
+.img-txt__content-audio {
+    display: flex;
+    align-items: center;
+}
+.play-icon svg {
+    width: 70px;
+    height: 80px;
+}
+.sound-icon svg {
+    width: 85px;
+    height: 70px;
+}
+@media  screen and (min-width: 769px){
+    section.img-txt {
+        padding: 0 60px;
+    }
+    .audio.remade .img-txt__title {
+        justify-content: center;
+    }
+    .audio.remade .img-txt__img--img img {
+        aspect-ratio: 6 / 7;
+    }
+    .audio.remade .img-txt__title-inner {
+        max-width: 500px;
+    }
+    .audio.remade .img-txt__img {
+        flex: 0 1 505px;
+    }
+    .audio.remade.img-landscape .img-txt__img,
+    .audio.remade.img-landscape .img-txt__content {
+        flex: 0 1 795px;
+    }
+    .audio.remade .img-txt__wrapper {
+        justify-content: space-between;
+    }
+    .img-txt__wrapper {
+        flex-direction: row;
+    }
+    .img-txt__content,
+    .img-txt__img {
+        flex: 0 0 calc(50% - 15px);
+    }
+    .img-txt__title {
+        font-size: 28px;
+        text-align: right;
+    }
+    .img-txt__content {
+        font-size: 20px;
+    }
+    .img-txt__content--title {
+        font-size: 22px;
+    }
+    .img-txt__img--img-description {
+        font-size: 16px;
+        max-width: 620px;
+    }
+    .img-txt__img--img {
+        padding: 10px;
+    }
+}
+@media  screen and (min-width: 1200px) {
+    section.img-txt {
+        padding: 0 72px 0 90px;
+        margin: 0 auto 160px;
+    }
+    .audio.remade .img-txt__title-inner {
+        max-width: 850px;
+    }
+    .audio.remade.img-landscape .img-txt__img--img img {
+        object-position: center -250px;
+    }
+    .audio.remade .img-txt__title img {
+        width: 183px;
+        height: 183px;
+        top: -40px;
+        left: -155px;
+    }
+    .img-txt__title {
+        margin: -20px 0 100px 0;
+        font-size: 52px;
+        position: relative;
+    }
+    .img-txt__content {
+        padding: 50px 0 0 0;
+    }
+    .img-txt__content:before {
+        width: 9px;
+        height: 127px;
+    }
+    .img-txt__content--title,
+    .img-txt__content--list {
+        padding-left: 94px;
+    }
+    .img-txt__content--list {
+        max-width: 794px;
+    }
+    .img-txt__content,
+    .img-txt__content--list {
+        gap: 30px;
+    }
+    .img-txt__img--img {
+        margin-bottom: 33px;
+        padding: 15px;
+    }
+    .img-txt__img--img-description {
+        font-size: 27px;
+    }
+    .audio.remade .img-txt__img--img-description {
+        font-size: 21px;
+    }
+    .play-icon svg {
+        width: 135px;
+        height: 163px;
+    }
+    .sound-icon svg {
+        width: 142px;
+        height: 142px;
+    }
+}
+@media  screen and (min-width: 1500px) {
+    section.img-txt.audio.remade {
+        padding: 0 170px 0 90px;
+    }
+    section.img-txt.audio.remade.img-landscape {
+        padding: 0 70px 0 90px;
+    }
+    .img-txt__title {
+        margin: -20px 0 165px 0;
+    }
+    .img-txt__content--title,
+    .img-txt__content--list {
+        font-size: 32px;
+    }
+
+}
+.img-txt__content-audio .js-play {
+    cursor:pointer;
+    outline:0;
+}
+.img-txt__content-audio .js-play.is-playing svg,
+.img-txt__content-audio .js-sound.is-playing svg {
+    opacity: 1;
+    scale: 1.2;
+    filter: saturate(1.2);
+    fill: #6F3091;
+}
+
+.img-txt__content-audio .js-sound svg { opacity:.7; transition:opacity .2s ease; }

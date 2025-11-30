@@ -1,0 +1,268 @@
+section.content-image {
+    padding: 0 20px;
+    margin: 50px auto;
+    font-family: "Ubuntu", serif;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 45px;
+}
+.content-image__content {
+    font-family: "Ubuntu", sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    letter-spacing: 0;
+    color: #6F3091;
+    padding: 25px 0 0 40px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.content-image.reverse .content-image__content {
+    padding: 25px 40px 0 0;
+    margin-top: -60px;
+}
+.content-image.reverse .content-image__content:before {
+    left: auto;
+    right: 0;
+}
+.content-image.reverse .content-image__content--text,
+.content-image.reverse .content-image__content-description {
+    padding-left: 40px;
+}
+.content-image.reverse  .content-image__content,
+.content-image.reverse  .content-image__content--title {
+    text-align: right;
+}
+.content-image__content--text {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.content-image__content--text p {
+    margin: 0;
+}
+.content-image__content-subtitle {
+    font-weight: 700;
+}
+.content-image__image {
+    display: flex;
+    justify-content: flex-end;
+}
+.content-image.reverse .content-image__image {
+    justify-content: flex-start;
+}
+.content-image__content-arrow {
+    width: 30px;
+    height: 40px;
+    position: absolute;
+    top: 0;
+    right: 35px;
+}
+.content-image__image img {
+    max-width: 190px;
+}
+.content-image__content--title {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1;
+    letter-spacing: 0;
+    color: #6F3091;
+    margin: 0;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.content-image__content-description {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: Italic;
+    font-size: 13px;
+    line-height: 1;
+    letter-spacing: 0;
+    text-align: left;
+    color: #BDCAE3;
+    width: 100%;
+    margin: 0 auto;
+}
+.content-image.reverse .content-image__content-description {
+    text-align: center;
+    max-width: 270px;
+}
+.content-image__content-description.displaced {
+    position: relative;
+    padding-top: 55px;
+}
+.content-image__content-description.displaced {
+    position: relative;
+}
+.content-image__content-description.displaced p {
+    margin: 0;
+}
+.content-image__content:before {
+    content: '';
+    width: 4px;
+    height: 60px;
+    background: #EEDBF4;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.content-image__content--list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.content-image__content-audio {
+    display: flex;
+    align-items: center;
+}
+.play-icon svg {
+    width: 70px;
+    height: 80px;
+}
+.sound-icon svg {
+    width: 85px;
+    height: 70px;
+}
+@media  screen and (min-width: 576px) {
+    .content-image__image img {
+        max-width: 250px;
+    }
+}
+@media  screen and (min-width: 769px){
+    section.content-image {
+        padding: 0 60px;
+        flex-direction: row;
+    }
+    section.content-image.reverse {
+        flex-direction: row-reverse;
+    }
+    .content-image.reverse .content-image__content {
+        margin-top: 0;
+    }
+    .content-image.reverse .content-image__content--text {
+        padding-left: 0;
+    }
+    .content-image.reverse .content-image__content-description {
+        padding-left: 0;
+        position: relative;
+        left: -70px;
+    }
+    .content-image__image img {
+        max-width: 250px;
+        max-height: 400px;
+        object-fit: contain;
+        object-position: top;
+    }
+    .content-image__image {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        justify-content: flex-end;
+    }
+    .content-image.reverse .content-image__image {
+        justify-content: center;
+    }
+    .content-image__content,
+    .content-image__img {
+        flex: 0 0 calc(50% - 15px);
+    }
+    .content-image__title {
+        font-size: 28px;
+        text-align: right;
+    }
+    .content-image__content {
+        font-size: 20px;
+    }
+    .content-image__content--title {
+        font-size: 22px;
+        margin-bottom: 0;
+    }
+    .content-image__img--img-description {
+        font-size: 16px;
+        max-width: 620px;
+    }
+    .content-image__img--img {
+        padding: 10px;
+    }
+}
+@media  screen and (min-width: 1200px) {
+    section.content-image {
+        padding: 0 90px;
+        margin: 100px auto 150px;
+    }
+    .content-image__content--title {
+        font-size: 32px;
+    }
+    .content-image__content {
+        padding: 50px 0 0 94px;
+        flex: 1 1 880px;
+        font-size: 32px;
+    }
+    .content-image__content:before {
+        width: 9px;
+        height: 127px;
+    }
+    .content-image__content,
+    .content-image__content--text {
+        gap: 35px;
+    }
+    .content-image__img--img {
+        margin-bottom: 33px;
+        padding: 15px;
+    }
+    .content-image__content-description {
+        font-size: 27px;
+    }
+    .content-image__image img {
+        max-width: 410px;
+        max-height: 380px;
+    }
+    .content-image.reverse .content-image__image img {
+        max-width: 480px;
+        max-height: 720px;
+    }
+    .content-image.reverse .content-image__content {
+        flex: 1 0 770px;
+        padding-right: 94px;
+    }
+    .content-image.reverse .content-image__content-description {
+        max-width: 600px;
+        padding-top: 150px;
+    }
+    .content-image__content-arrow {
+        height: 120px;
+        width: 85px;
+    }
+    .content-image.reverse .content-image__image {
+        justify-content: flex-start;
+        padding-left: 94px;
+    }
+}
+@media  screen and (min-width: 1500px) {
+    .content-image__content {
+        flex: 1 0 880px;
+    }
+    section.content-image {
+        margin-top: 271px;
+    }
+    .content-image__content--title,
+    .content-image__content--list {
+        font-size: 32px;
+    }
+    .content-image.reverse .content-image__content {
+        flex: 1 0 865px;
+    }
+    .content-image.reverse .content-image__content-description {
+       left: -100px;
+    }
+}
+@media screen and (min-width: 1800px) {
+    .content-image.reverse .content-image__content-description {
+        left: -300px;
+    }
+}

@@ -1,0 +1,140 @@
+.grid-different-sides {
+    margin: 50px 0;
+    padding: 0 30px;
+}
+.grid-different-sides__cards,
+.grid-different-sides__card-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 21px;
+}
+.grid-different-sides__cards {
+    position: relative;
+}
+.grid-different-sides__cluster {
+    margin-bottom: 110px;
+}
+.grid-different-sides__card-wrapper:nth-child(2n) {
+    margin-left: auto;
+}
+.grid-different-sides__card-wrapper:nth-child(2n+1){
+    margin-right: auto;
+}
+.grid-different-sides__card {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 1;
+    letter-spacing: 0;
+    padding: 5px 10px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 115px;
+    height: 67px;
+    background: #E8F0FF;
+    border-radius: 11px;
+    color: #6F3091;
+}
+figure.grid-different-sides__image {
+    position: absolute;
+    z-index: -1;
+    opacity: 0.64;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+.grid-different-sides__card-title {
+    opacity: 0.64;
+    font-weight: 400;
+}
+.grid-different-sides__quote {
+    margin: 0;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: Italic;
+    font-size: 14px;
+    line-height: 1;
+    letter-spacing: 0;
+    color: #6F3091;
+    border-radius: 11px;
+    padding: 40px 30px 50px;
+    position: relative;
+}
+.grid-different-sides__quote p {
+    opacity: .64;
+    margin: 0;
+}
+.grid-different-sides__quote--bg {
+    margin: 0;
+    position: absolute;
+    z-index: -1;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    object-fit: cover;
+}
+.grid-different-sides__quote--bg-mob {
+    object-fit: contain;
+}
+img.grid-different-sides__quote--bg {
+    display: none;
+}
+.grid-different-sides__container {
+    max-width: 315px;
+    margin: 0 auto;
+}
+@media screen and (min-width: 769px){
+    .grid-different-sides__container {
+        max-width: 100%;
+    }
+    .grid-different-sides__cluster {
+        max-width: 764px;
+        margin: 0 auto 110px;
+    }
+    .grid-different-sides__card {
+        width: 287px;
+        height: 166px;
+    }
+    .grid-different-sides__cards,
+    .grid-different-sides__card-wrapper {
+        gap: 53px;
+    }
+    .grid-different-sides-title.img-txt__title {
+        text-align: center;
+        font-size: 32px;
+    }
+    .grid-different-sides__card {
+        font-size: 25px;
+    }
+    .grid-different-sides__quote {
+        font-size: 20px;
+        padding: 25px 110px 25px 70px;
+        max-width: 710px;
+        margin: 0 auto;
+    }
+    .grid-different-sides__quote--bg-mob {
+        display: none;
+    }
+    img.grid-different-sides__quote--bg {
+        display: block;
+        object-fit: cover;
+    }
+    .grid-different-sides {
+        margin: 50px 0 150px;
+    }
+}
+@media screen and (min-width: 1200px) {
+    .grid-different-sides__quote {
+        font-size: 28px;
+        padding: 40px 110px 40px 70px;
+        max-width: 1000px;
+    }
+}

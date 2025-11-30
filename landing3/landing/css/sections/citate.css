@@ -1,0 +1,118 @@
+section.citate {
+    margin: 50px 0;
+}
+.citate__wrapper {
+    position: relative;
+    border: 2px solid #EEDBF4;
+    padding: 30px 10px;
+    margin: 0 auto;
+    max-width: 300px;
+    border-radius: 8px;
+}
+.citate .title {
+    margin-bottom: 20px;
+}
+.citate__decor {
+    width: 70px;
+    height: 85px;
+    position: absolute;
+    top: -40px;
+    right: -20px;
+}
+.citate__title {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0;
+    text-align: center;
+    color: #6F3091;
+    margin: 0;
+}
+.citate.decor-left .citate__title {
+    color: #ACBAD6;
+    font-style: italic;
+}
+.citate.decor-left .citate__decor {
+    height: 100px;
+    right: auto;
+    left: -20px;
+    top: -40px;
+    transform: rotate(36deg);
+}
+.citate__title + .citate__title {
+    margin-top: 20px;
+}
+.citate .bottom__decor {
+    max-width: 50px;
+    display: block;
+    margin: 30px auto 0;
+}
+section.citate.decor-left {
+    margin: 70px 0;
+}
+@media screen and (min-width: 769px){
+    .citate .title {
+        margin-bottom: 50px;
+    }
+    .citate__wrapper {
+        max-width: 600px;
+        margin: 0 auto;
+        border-width: 3px;
+    }
+    .citate__decor {
+        width: 120px;
+        height: 160px;
+        top: -60px;
+        right: -30px;
+    }
+    .citate__title {
+        font-size: 28px;
+    }
+    .citate .bottom__decor {
+        max-width: 100px;
+        margin: 50px auto 0;
+    }
+    section.citate.decor-left {
+        margin: 120px 0;
+    }
+    .citate.decor-left .citate__decor {
+        width: 134px;
+        height: 190px;
+        left: -40px;
+        top: -90px;
+    }
+    .citate__title + .citate__title {
+        margin-top: 40px;
+    }
+}
+@media screen and (min-width: 1200px){
+    section.citate {
+        margin: 100px 0;
+    }
+    .citate .bottom__decor {
+        max-width: 106px;
+        margin: 65px auto 0;
+    }
+    .citate__wrapper {
+        max-width: 1065px;
+        margin: 150px auto 128px;
+        padding: 60px 30px;
+        border-radius: 23px;
+        border-width: 4px;
+    }
+    .citate__decor {
+        width: 170px;
+        height: 210px;
+        top: -100px;
+        right: -40px;
+    }
+    .citate__title {
+        font-size: 32px;
+    }
+    .citate__title + .citate__title {
+        margin-top: 70px;
+    }
+    .citate.decor-left .citate__wrapper {
+        max-width: 1000px;
+    }
+}
